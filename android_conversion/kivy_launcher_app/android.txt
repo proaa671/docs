@@ -1,0 +1,3 @@
+title=Hydra AI Assistant
+author=OpenHands
+orientation=portrait
