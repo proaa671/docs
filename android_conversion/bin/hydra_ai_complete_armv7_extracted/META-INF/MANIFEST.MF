@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Created-By: Hydra AI Assistant
+Main-Class: org.kivy.android.PythonActivity
+
